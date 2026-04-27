@@ -1,0 +1,34 @@
+:root {
+  --rikkei-red: #a91e2c;
+  --rikkei-black: #212529;
+}
+
+.btn-primary {
+  background-color: var(--rikkei-red) !important;
+  border-color: var(--rikkei-red) !important;
+}
+
+.btn-primary:hover {
+  background-color: #8a1824 !important; /* Đỏ đậm hơn khi hover */
+  border-color: #8a1824 !important;
+}
+
+.btn-outline-dark {
+  color: var(--rikkei-black) !important;
+  border-color: var(--rikkei-black) !important;
+}
+
+.btn-outline-dark:hover {
+  background-color: var(--rikkei-black) !important;
+  color: white !important;
+}
+
+.brand-color {
+  color: var(--rikkei-red);
+}
+
+.event-card {
+  max-width: 800px;
+  border: none;
+  border-radius: 15px;
+}

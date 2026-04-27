@@ -1,0 +1,55 @@
+header {
+  height: 60px;
+  background-color: rgb(209, 207, 207);
+}
+
+.container {
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav > a {
+  text-decoration: none;
+  color: grey;
+  display: none;
+}
+
+nav > a.active {
+  color: black;
+  font-weight: 900;
+}
+
+@media (min-width: 768px) {
+  .btn_menu {
+    display: none;
+  }
+
+  nav > a {
+    display: inline-block;
+    margin-left: 20px;
+  }
+}
+
+.banner {
+  height: 500px;
+  background-color: #f8f9fa;
+}
+
+.banner .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.banner .content {
+  width: 50%;
+}
+
+.banner img {
+  width: 40%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 10px;
+}

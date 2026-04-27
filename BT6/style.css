@@ -1,0 +1,10 @@
+.announcement-bar {
+  background-color: #ffc107;
+  color: #333;
+  width: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
